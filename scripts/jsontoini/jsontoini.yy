@@ -1,12 +1,13 @@
 {
-  "isDnD": false,
-  "isCompatibility": false,
-  "parent": {
-    "name": "Saving & Loading",
-    "path": "folders/Scripts/Saving & Loading.yy",
+  "$GMScript":"v1",
+  "%Name":"jsontoini",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"jsontoini",
+  "parent":{
+    "name":"Saving & Loading",
+    "path":"folders/Scripts/Saving & Loading.yy",
   },
-  "resourceVersion": "1.0",
-  "name": "jsontoini",
-  "tags": [],
-  "resourceType": "GMScript",
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
 }

@@ -1,12 +1,13 @@
 {
-  "isDnD": false,
-  "isCompatibility": false,
-  "parent": {
-    "name": "Saving & Loading",
-    "path": "folders/Scripts/Saving & Loading.yy",
+  "$GMScript":"v1",
+  "%Name":"save_chart",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"save_chart",
+  "parent":{
+    "name":"Saving & Loading",
+    "path":"folders/Scripts/Saving & Loading.yy",
   },
-  "resourceVersion": "1.0",
-  "name": "save_chart",
-  "tags": [],
-  "resourceType": "GMScript",
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
 }

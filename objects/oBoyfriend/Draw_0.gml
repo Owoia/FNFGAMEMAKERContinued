@@ -1,5 +1,6 @@
 if (isPixel) gpu_set_texfilter(false); // pixel filtering
 
+
 if !(global.auto) {
 	singSprite = -1;
 	if (notePlaying = notes.left) { 

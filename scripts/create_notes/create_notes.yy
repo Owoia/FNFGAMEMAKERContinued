@@ -1,12 +1,13 @@
 {
-  "isDnD": false,
-  "isCompatibility": false,
-  "parent": {
-    "name": "Editor",
-    "path": "folders/Scripts/Editor.yy",
+  "$GMScript":"v1",
+  "%Name":"create_notes",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"create_notes",
+  "parent":{
+    "name":"Editor",
+    "path":"folders/Scripts/Editor.yy",
   },
-  "resourceVersion": "1.0",
-  "name": "create_notes",
-  "tags": [],
-  "resourceType": "GMScript",
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
 }

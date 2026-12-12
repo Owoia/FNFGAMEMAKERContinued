@@ -1,23 +1,23 @@
 if !(global.dead) {
 	
 // bpm code
-if (bpmTimer >= 120) {
+if (bpmTimer >= 118) {
 	iconBopVsp = 0;
 	iconBop = 0.2;
-	bpmTimer = 0 + (bpmTimer - 120);
+	bpmTimer = 0 + (bpmTimer - 118);
 }
 bpmTimer += (global.bpm / 60) * global.deltaMultiplier;
 
 if !(global.flashlight) {
 	global.hp = clamp(global.hp, 0, 100)
-
-	var hpWidth = (global.hp / hpMax) * healthXOff;
+	var hpWidthPRE = (global.hp / hpMax) * healthXOff; 
+	hpWidth = lerp(hpWidthPRE,hpWidth,0.2);
 	draw_rectangle_color(x + outlineWidth, y - outlineWidth, x - healthXOff - outlineWidth, y + healthYOff + outlineWidth, c_black, c_black, c_black, c_black, false);
 	draw_rectangle_color(x, y, x - healthXOff, y + healthYOff, c_red, c_red, c_red, c_red, false);
 	draw_rectangle_color(x, y, x - hpWidth, y + 10, c_lime, c_lime, c_lime, c_lime, false);
 
-	var boyHpLow = (global.hp <= 10) or (global.fragile);
-	var enemyHpLow = (global.hp >= 90);
+	var boyHpLow = (global.hp <= 15) or (global.fragile);
+	var enemyHpLow = (global.hp >= 85);
 
 	enem = global.enemy;
 	bf = 0;
@@ -40,9 +40,17 @@ draw_set_font(global.comboNumberFont);
 if (global.enemy = 8) or (global.enemy = 9) or (global.enemy = 10) draw_set_font(global.comboNumberFontPixel);
 draw_set_halign(fa_right);
 hiddenScore = lerp(hiddenScore, global.curScore, 0.2);
-draw_text_transformed(1270, 5, round(hiddenScore), 0.3, 0.3, 0);
-draw_text_transformed(1270, 35, "x" + string(global.combo), 0.3, 0.3, 0);
+//draw_text_transformed(1270, 5, round(hiddenScore), 0.3, 0.3, 0);
+//draw_text_transformed(1270, 35, "x" + string(global.combo), 0.3, 0.3, 0);
 draw_set_halign(fa_left);
+font_enable_effects(fntDefaultOutline, true, {
+    outlineEnable: true,
+    outlineDistance: 2,
+    outlineColour: c_black,
+    outlineAlpha: 1
+});
+draw_set_font(fntDefaultOutline);
+draw_text_transformed(751,677,"Score: " + string(global.curScore),0.8,0.8,0);
 draw_set_font(fntDefault);
 
 if (global.advancedHud) or (global.auto) {

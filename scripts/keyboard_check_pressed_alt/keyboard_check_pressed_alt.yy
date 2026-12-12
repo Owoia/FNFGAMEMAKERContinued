@@ -1,12 +1,13 @@
 {
-  "isDnD": false,
-  "isCompatibility": false,
-  "parent": {
-    "name": "Simple",
-    "path": "folders/Scripts/Simple.yy",
+  "$GMScript":"v1",
+  "%Name":"keyboard_check_pressed_alt",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"keyboard_check_pressed_alt",
+  "parent":{
+    "name":"Simple",
+    "path":"folders/Scripts/Simple.yy",
   },
-  "resourceVersion": "1.0",
-  "name": "keyboard_check_pressed_alt",
-  "tags": [],
-  "resourceType": "GMScript",
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
 }

@@ -1,12 +1,13 @@
 {
-  "isDnD": false,
-  "isCompatibility": false,
-  "parent": {
-    "name": "Simple",
-    "path": "folders/Scripts/Simple.yy",
+  "$GMScript":"v1",
+  "%Name":"string_upper_first",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"string_upper_first",
+  "parent":{
+    "name":"Simple",
+    "path":"folders/Scripts/Simple.yy",
   },
-  "resourceVersion": "1.0",
-  "name": "string_upper_first",
-  "tags": [],
-  "resourceType": "GMScript",
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
 }

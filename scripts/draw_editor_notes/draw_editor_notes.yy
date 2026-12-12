@@ -1,12 +1,13 @@
 {
-  "isDnD": false,
-  "isCompatibility": false,
-  "parent": {
-    "name": "Editor",
-    "path": "folders/Scripts/Editor.yy",
+  "$GMScript":"v1",
+  "%Name":"draw_editor_notes",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"draw_editor_notes",
+  "parent":{
+    "name":"Editor",
+    "path":"folders/Scripts/Editor.yy",
   },
-  "resourceVersion": "1.0",
-  "name": "draw_editor_notes",
-  "tags": [],
-  "resourceType": "GMScript",
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
 }
