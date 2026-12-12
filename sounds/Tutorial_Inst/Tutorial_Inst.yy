@@ -10,7 +10,7 @@
   "compression":1,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":67.21806,
+  "duration":67.21306,
   "exportDir":"",
   "name":"Tutorial_Inst",
   "parent":{

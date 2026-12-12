@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":4.088333,
+  "duration":4.0833335,
   "exportDir":"",
   "name":"fnf_loss_sfx",
   "parent":{

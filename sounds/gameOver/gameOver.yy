@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":38.405,
+  "duration":38.4,
   "exportDir":"",
   "name":"gameOver",
   "parent":{

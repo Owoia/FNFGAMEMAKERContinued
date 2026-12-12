@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.422959,
+  "duration":0.37312925,
   "exportDir":"",
   "name":"sndBfEee",
   "parent":{
