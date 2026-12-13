@@ -32,6 +32,7 @@ with (instance_place(x, y + 85, oArrowButton)) {
 		obj.animationTimer = 70 + other.sliderLength / 8;
 		
 		if (other.sliderLength <= 0) {
+			drainhealth(global.healthdrainval,false);
 			instance_destroy(other);
 			obj.holdAnimation = false;
 			obj.animationIndex = 0;
@@ -41,7 +42,8 @@ with (instance_place(x, y + 85, oArrowButton)) {
 				other.sliderLength -= global.noteSpeed * global.deltaMultiplier;
 				other.curNoteSpeed = 0;
 				obj.holdAnimation = true;
-			} else {			
+			} else {
+				drainhealth(global.healthdrainval,true);
 				other.enemyHeld = true;
 				obj.holdAnimation = true;
 			}

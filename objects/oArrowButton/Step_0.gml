@@ -32,7 +32,7 @@ if !(enemy) && !(global.auto) {
 					keyPressedWith = other.key;	
 					altkeyPressedWith = other.altKey;	
 				}
-				global.hp += 1;
+				global.hp += 2;
 				oBoyfriend.missed = false;
 				global.playVoice = 1;
 				
@@ -77,7 +77,7 @@ if !(enemy) && !(global.auto) {
 		
 		if (oBoyfriend.missed) {
 			audio_play_sound(asset_get_index("missnote" + choose("1", "2", "3")), 10, false);
-			global.hp -= 2;	
+			global.hp -= 5;	
 			global.playVoice = 0;
 			global.curScore -= 10 * global.currentMultiplier;
 			global.combo = 0;

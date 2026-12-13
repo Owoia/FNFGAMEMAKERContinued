@@ -30,4 +30,6 @@ function freeplay_songs(){
 	song[19] = "ugh";
 	song[20] = "guns";
 	song[21] = "stress";
+	
+	song[22] = "BS"
 }

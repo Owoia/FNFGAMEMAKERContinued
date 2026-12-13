@@ -4,7 +4,8 @@ animationTimer = 0;
 animationIndex = 0;
 holdAnimation = false;
 singFrameMulti = 1;
-
+global.healthdrain = false;
+global.healthdrainval = 1;
 sprEnemy[0] = "sGirlfriend";
 sprEnemy[1] = "sDad";
 sprEnemy[2] = "sSpooky";
@@ -32,19 +33,53 @@ sprUp = asset_get_index(sprChosen + "Up");
 sprRight = asset_get_index(sprChosen + "Right");
 
 sprite_index = sprIdle;
-
-if (global.enemy = 6) {
-	sprLeftAlt =	sCParentsMomLeft;
-	sprDownAlt =	sCParentsMomDown;
-	sprUpAlt =	sCParentsMomUp;
-	sprRightAlt =	sCParentsMomRight;
-}
-
 scale = image_yscale;
-if (global.enemy = 8) or (global.enemy = 9) or (global.enemy = 10) or (global.enemy = 103) scale = 6;
 
 flipped = false;
-if (global.enemy = 4) or (global.enemy = 103) flipped = true;
+
+switch global.enemy {
+	
+		case 1:
+		global.healthdrain = true;
+		global.healthdrainval = 1;
+		break;
+		
+		case 4:
+		flipped = true;
+		break;
+		
+		case 6:
+		global.healthdrain = true;
+		global.healthdrainval = 2;
+		sprLeftAlt =	sCParentsMomLeft;
+		sprDownAlt =	sCParentsMomDown;
+		sprUpAlt =	sCParentsMomUp;
+		sprRightAlt =	sCParentsMomRight;
+		break;
+		
+		case 8:
+		scale = 6;
+		break;
+		
+		case 9:
+		scale = 6;
+		break;
+		
+		case 10:
+		scale = 6;
+		break;
+		
+		case 103:
+		scale = 6;
+		flipped = true;
+		break;
+		
+	
+}
+
+
+
+
 if (flipped) {
 	var oldLeft = sprLeft; var oldRight = sprRight;
 	sprLeft = oldRight; sprRight = oldLeft;
