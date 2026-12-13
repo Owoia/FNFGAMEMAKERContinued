@@ -17,6 +17,7 @@ function load_chart(songNam, dif){
 	global.song = asset_get_index(ini_read_string("Song", "Song File", "Dadbattle_Inst"));
 	global.voices = ini_read_string("Song", "Vocal File", "Dadbattle_Voices");
 	if (global.voices != "") global.voices = asset_get_index(global.voices);
+	global.artist = ini_read_string("Song", "Artist", "Unknown");
 	
 	global.noteSpeed = ini_read_real("Song", "Notespeed", global.noteSpeed);
 	global.bpm = ini_read_real("Song", "BPM", global.bpm);

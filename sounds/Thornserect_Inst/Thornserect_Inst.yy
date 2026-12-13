@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Thornserect_Inst",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":113.68422,
+  "exportDir":"",
+  "name":"Thornserect_Inst",
+  "parent":{
+    "name":"Thorns Erect",
+    "path":"folders/Sounds/Music/Custom/Thorns Erect.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Thornserect_Inst.ogg",
+  "volume":1.0,
+}

@@ -44,8 +44,19 @@ switch global.enemy {
 		global.healthdrainval = 1;
 		break;
 		
+		case 2:
+		break;
+		
+		case 3:
+		break;
+		
 		case 4:
 		flipped = true;
+		break;
+		
+		case 5:
+		global.healthdrain = true;
+		global.healthdrainval = 1;
 		break;
 		
 		case 6:
@@ -55,6 +66,9 @@ switch global.enemy {
 		sprDownAlt =	sCParentsMomDown;
 		sprUpAlt =	sCParentsMomUp;
 		sprRightAlt =	sCParentsMomRight;
+		break;
+		
+		case 7:
 		break;
 		
 		case 8:

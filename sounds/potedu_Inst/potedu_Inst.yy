@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"potedu_Inst",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":1,
+  "compressionQuality":2,
+  "conversionMode":0,
+  "duration":127.98984,
+  "exportDir":"",
+  "name":"potedu_Inst",
+  "parent":{
+    "name":"PotEdu",
+    "path":"folders/Sounds/Music/PotEdu.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"potedu_Inst.ogg",
+  "volume":1.0,
+}

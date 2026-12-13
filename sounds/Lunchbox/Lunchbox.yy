@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":29.549,
+  "duration":29.544014,
   "exportDir":"",
   "name":"Lunchbox",
   "parent":{

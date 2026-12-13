@@ -22,6 +22,8 @@ restartTimer = -1; // how long it has been since you pressed restart (dead varia
 notePlaying = 0; // what direction the animation should be played as
 
 singFrameMulti = 1; // the multiplier for the animation image speed
+
+
 if (global.enemy = 5) singFrameMulti = 2;
 singFrame = 0; // the frame the animation is on
 

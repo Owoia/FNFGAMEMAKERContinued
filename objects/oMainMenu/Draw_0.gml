@@ -13,6 +13,6 @@ var spr = sOptions;
 if (menuSelected = 2) spr = sOptionsSelect;
 draw_sprite_ext(spr, image_index, x, y + (160 * 2), 1, 1, 0, c_white, round(textFlash[2]));
 
-var spr = sDonate;
+var spr = sDonate; //ACTUALLY CREDITS!
 if (menuSelected = 3) spr = sDonateSelect;
 draw_sprite_ext(spr, image_index, x, y + (160 * 3), 1, 1, 0, c_white, round(textFlash[3]));

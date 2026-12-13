@@ -1,5 +1,5 @@
 // debug
-draw_text_transformed(0, -2, "FPS: " + string(fps), 0.6, 0.6, 0);
+draw_text_transformed(2, -2, "FPS: " + string(fps) + "\nG-SLICE DEVELOPMENT BUILD", 0.6, 0.6, 0);
 
 // volume display
 if (keyboard_check_pressed(189)) { global.volume -= 0.1; audio_play_sound(clickText, 0, false); volumeDisplay = 120; }

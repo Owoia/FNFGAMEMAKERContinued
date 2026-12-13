@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Voices_bf_pixel_erect",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":113.6842,
+  "exportDir":"",
+  "name":"Voices_bf_pixel_erect",
+  "parent":{
+    "name":"Thorns Erect",
+    "path":"folders/Sounds/Music/Custom/Thorns Erect.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Voices_bf_pixel_erect.ogg",
+  "volume":1.0,
+}

@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":112.958466,
+  "duration":112.95347,
   "exportDir":"",
   "name":"freakyMenu",
   "parent":{

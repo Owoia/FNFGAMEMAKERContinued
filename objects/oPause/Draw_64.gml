@@ -28,6 +28,6 @@ if (global.currentDif = 1) difString = "Normal";
 if (global.currentDif = 2) difString = "Hard";
 draw_set_halign(fa_right);
 
-draw_text_ext_transformed(1260, 0, global.songName + "\n" + difString, 20, 1000, 1.5, 1.5, 0);
+draw_text_ext_transformed(1260, 0, global.songName + "\n" + difString + "\nArist: " + global.artist, 20, 1000, 1.5, 1.5, 0);
 
 draw_set_halign(fa_left);

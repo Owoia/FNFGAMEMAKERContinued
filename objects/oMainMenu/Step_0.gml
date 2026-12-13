@@ -22,25 +22,39 @@ if !(selected) {
 	|| (gamepad_button_check_pressed(global.controller, gp_start))) {
 		if (instance_exists(oFade)) exit;
 		audio_play_sound(confirmMenu, 1, false);
-		if (menuSelected = 0) {
+		switch (menuSelected) {
+			case 0:
 			selected = true;
 			textFlash[1] = 0;
 			textFlash[2] = 0;
 			textFlash[3] = 0;
-		}
-		if (menuSelected = 1) {
+			break;
+			
+			case 1:
 			selected = true;
 			textFlash[0] = 0;
 			textFlash[2] = 0;
 			textFlash[3] = 0;
-		}
-		if (menuSelected = 2) {
+			break;
+			
+			case 2:
 			selected = true;
 			textFlash[0] = 0;
 			textFlash[1] = 0;
 			textFlash[3] = 0;
+			break;
+			
+			case 3:
+			selected = true;
+			textFlash[0] = 0;
+			textFlash[1] = 0;
+			textFlash[3] = 0;
+			break;
+			
+			
 		}
-		if (menuSelected = 3) url_open("https://ninja-muffin24.itch.io/funkin");
+
+
 	}
 	
 }
@@ -51,17 +65,26 @@ if (selected) {
 	if (bgFlash >= 1) bgFlash = 0; bgFlash += 0.02;
 }
 if (selectedTimer = 120) {
-	if (menuSelected = 0) {
+	switch (menuSelected) {
+		case 0:
 		o = instance_create_depth(0, 0, -10000, oFade);
 		o.roomTo = StoryMenu;
-	}
-	if (menuSelected = 1) {
+		break;
+		
+		case 1:
 		o = instance_create_depth(0, 0, -10000, oFade);
 		o.roomTo = FreePlay;
-	}
-	if (menuSelected = 2) {
+		break;
+		
+		case 2:
 		o = instance_create_depth(0, 0, -10000, oFade);
 		o.roomTo = Options;
+		break;
+		
+		case 3:
+		o = instance_create_depth(0, 0, -10000, oFade);
+		o.roomTo = Credits;
+		break;
 	}
 }
 

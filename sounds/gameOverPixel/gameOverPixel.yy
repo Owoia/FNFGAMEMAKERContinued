@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":76.805,
+  "duration":76.8,
   "exportDir":"",
   "name":"gameOverPixel",
   "parent":{
